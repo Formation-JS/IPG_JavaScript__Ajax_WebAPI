@@ -1,0 +1,52 @@
+{
+  "patient": [
+    {
+      "id": 1,
+      "name": "Capitaine Joues-Rouges",
+      "pokemon": "Pikachu",
+      "illness": "Accumulation d'électricité statique (éternue des éclairs)",
+      "curable": true,
+      "registrationDate": "2025-10-18"
+    },
+    {
+      "id": 2,
+      "name": "Zippo",
+      "pokemon": "Salamèche",
+      "illness": "Syndrome de la queue mouillée (risque d'extinction)",
+      "curable": true,
+      "registrationDate": "2025-10-18"
+    },
+    {
+      "id": 3,
+      "name": "Coin-Coin Doliprane",
+      "pokemon": "Psykokwak",
+      "illness": "Céphalée psychique chronique",
+      "curable": false,
+      "registrationDate": "2025-10-19"
+    },
+    {
+      "id": 4,
+      "name": "Sa Majesté la Sieste",
+      "pokemon": "Ronflex",
+      "illness": "Narcolepsie obstructive (bloque le couloir)",
+      "curable": false,
+      "registrationDate": "2025-10-20"
+    },
+    {
+      "id": 5,
+      "name": "Le Trempette",
+      "pokemon": "Magicarpe",
+      "illness": "Trouble de l'éclaboussure compulsive",
+      "curable": true,
+      "registrationDate": "2025-10-20"
+    },
+    {
+      "id": 6,
+      "name": "Fantominus Blagueur",
+      "pokemon": "Fantominus",
+      "illness": "Perte de cohésion gazeuse (fait des courants d'air)",
+      "curable": true,
+      "registrationDate": "2025-10-21"
+    }
+  ]
+}
